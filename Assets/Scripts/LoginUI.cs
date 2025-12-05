@@ -15,7 +15,7 @@ public class LoginUI : MonoBehaviour
     public TMP_Text errorText;
 
     [Header("Mock Credentials")]
-    public string correctUsername = "admin";
+    public string correctUsername = "kutumb";
     public string correctPassword = "1234";
 
     private void Start()
